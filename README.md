@@ -20,4 +20,4 @@ Then visit `http://localhost:8000`.
 
 ## Deploy
 
-The GitHub Actions workflow in `.github/workflows/pages.yml` publishes the site to GitHub Pages whenever changes are pushed to `main`.
+For the first deployment, enable **Settings → Pages → Build and deployment → Source: GitHub Actions**. The workflow in `.github/workflows/pages.yml` then publishes the site on every push to `main`.
