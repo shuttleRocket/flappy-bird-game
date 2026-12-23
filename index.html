@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#93dcff">
+    <meta name="description" content="A cheerful, free-to-play Flappy Bird-style arcade game.">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'">
+    <title>Flappy Bird — Sky Hop</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="page">
+      <header class="heading">
+        <p class="eyebrow">A tiny sky-high challenge</p>
+        <h1>Sky <span>Hop</span></h1>
+        <p class="subtitle">Keep your wings moving. How far can you fly?</p>
+      </header>
+
+      <section class="game-card" aria-label="Sky Hop game">
+        <div class="scoreboard" aria-live="polite">
+          <div class="score">
+            <span class="score-label">SCORE</span>
+            <span id="score" class="score-value">0</span>
+          </div>
+          <div class="best">
+            <span class="score-label">BEST</span>
+            <span id="best" class="score-value">0</span>
+          </div>
+        </div>
+        <div class="game-wrap">
+          <canvas id="game" width="480" height="640" aria-label="Game area. Press Space or click to flap." role="img"></canvas>
+          <div id="overlay" class="overlay">
+            <div class="overlay-card">
+              <span id="overlay-icon" class="overlay-icon" aria-hidden="true">🐤</span>
+              <p id="overlay-kicker" class="overlay-kicker">READY, BIRD?</p>
+              <h2 id="overlay-title">Let’s fly!</h2>
+              <p id="overlay-copy">Tap, click, or press space to flap through the pipes.</p>
+              <button id="play-button" type="button">Start flying <span aria-hidden="true">→</span></button>
+            </div>
+          </div>
+        </div>
+        <footer class="game-footer">
+          <span><kbd>SPACE</kbd> or <kbd>↑</kbd> to flap</span>
+          <span class="footer-dot" aria-hidden="true">•</span>
+          <span>Click or tap, too</span>
+        </footer>
+      </section>
+
+      <p class="page-note">A little game for your next coffee break <span aria-hidden="true">☁️</span></p>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
